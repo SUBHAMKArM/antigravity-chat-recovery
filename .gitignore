@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.db.corrupt*
+*.bak
+*.log
+recovery_backup_*/
+__pycache__/
+.venv/
